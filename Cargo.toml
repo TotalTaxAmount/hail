@@ -1,0 +1,14 @@
+[workspace]
+members = [ "hail-assets", "hail-common","hail-core", "hail-input", "hail-render"]
+resolver = "2"
+
+[package]
+name = "hail-workspace"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+hail-core = { path = "./hail-core" }
+hail-render = { path = "./hail-render" }
+winit = "0.30.13"
